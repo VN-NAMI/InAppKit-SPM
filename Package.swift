@@ -20,8 +20,8 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "InAppKit",
-            url: "https://github.com/trinhxuanminh/InAppKit-SPM/releases/download/1.1.3/InAppKit.xcframework.zip",
-            checksum: "a22df1d9b6ad1984c8b91c3e65ac014404e0b94c38fc50e5d0cf2db4b7a45880"
+            url: "https://github.com/VN-NAMI/InAppKit-SPM/releases/download/1.2.0/InAppKit.xcframework.zip",
+            checksum: "be4c3e901e3175704ea46528b36ed6c97aef4d8af0d7deda5b85d82dcf087cc2"
         )
     ]
 )

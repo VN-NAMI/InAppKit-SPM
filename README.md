@@ -24,7 +24,7 @@
 2. Nhập URL của SPM repo:
 
 ```
-https://github.com/trinhxuanminh/InAppKit-SPM
+https://github.com/VN-NAMI/InAppKit-SPM
 ```
 
 3. Chọn phiên bản (Exact Version) → **Add Package**
@@ -34,7 +34,7 @@ https://github.com/trinhxuanminh/InAppKit-SPM
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/trinhxuanminh/InAppKit-SPM", from: "1.0.0")
+    .package(url: "https://github.com/VN-NAMI/InAppKit-SPM", from: "1.2.0")
 ],
 targets: [
     .target(
